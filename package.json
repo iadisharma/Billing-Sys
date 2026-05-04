@@ -1,0 +1,68 @@
+{
+  "name": "billing-system",
+  "version": "1.0.0",
+  "description": "Billing & Inventory Management System for Indian Retail",
+  "main": "out/main/index.js",
+  "homepage": "./",
+  "scripts": {
+    "dev": "cross-env ELECTRON_RUN_AS_NODE= electron-vite dev",
+    "build": "cross-env ELECTRON_RUN_AS_NODE= electron-vite build",
+    "build:win": "cross-env ELECTRON_RUN_AS_NODE= electron-vite build && electron-builder --win",
+    "preview": "cross-env ELECTRON_RUN_AS_NODE= electron-vite preview"
+  },
+  "keywords": [
+    "billing",
+    "inventory",
+    "gst",
+    "pos",
+    "india"
+  ],
+  "author": "Billing System",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "date-fns": "^3.3.1",
+    "exceljs": "^4.4.0",
+    "lucide-react": "^0.344.0",
+    "papaparse": "^5.4.1",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.22.0",
+    "sql.js": "^1.12.0",
+    "uuid": "^9.0.0",
+    "zustand": "^4.5.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.1",
+    "concurrently": "^8.2.2",
+    "cross-env": "^7.0.3",
+    "electron": "^28.3.3",
+    "electron-builder": "^24.13.3",
+    "electron-vite": "^2.0.0",
+    "vite": "^5.1.4",
+    "wait-on": "^7.2.0"
+  },
+  "build": {
+    "appId": "com.billingsystem.app",
+    "productName": "BillingSystem",
+    "directories": {
+      "output": "dist-electron"
+    },
+    "files": [
+      "out/**/*",
+      "electron/**/*",
+      "assets/**/*"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "assets/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Billing System"
+    }
+  }
+}

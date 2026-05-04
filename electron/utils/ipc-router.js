@@ -1,0 +1,11 @@
+// Register all IPC handlers
+require('../handlers/auth.handler')
+require('../handlers/settings.handler')
+require('../handlers/products.handler')
+require('../handlers/customers.handler')
+require('../handlers/suppliers.handler')
+require('../handlers/invoices.handler')
+require('../handlers/inventory.handler')
+require('../handlers/purchases.handler')
+require('../handlers/reports.handler')
+require('../handlers/backup.handler')
